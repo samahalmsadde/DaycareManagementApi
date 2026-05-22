@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DaycareManagementApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b9760bbd0d01cb35212ad527840cee7463fd574")]
 [assembly: System.Reflection.AssemblyProductAttribute("DaycareManagementApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DaycareManagementApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
